@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bifrost-agent-kit"
+version = "0.1.0"
+description = "Shared source-level contracts for product-owned agent runtimes."
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [{name = "THelsby"}]
+
+[tool.setuptools]
+packages = ["bifrost_agent_kit"]
